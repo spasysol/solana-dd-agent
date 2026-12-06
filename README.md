@@ -206,7 +206,7 @@ screenshots/        web UI + memo screenshots for this README
 - [x] Demo video ≤ 3 min: https://www.youtube.com/watch?v=lkH5IHw1arg
       (57 s, Unlisted) — shows a live run
 - [x] Live demo link: https://spasysol.github.io/solana-dd-agent/
-      (GitHub Pages, static mirror of `public/`)
+      (GitHub Pages, static mirror of `public/` — Pages-only tweaks: relative asset paths, and SAMPLE loads the captured memo client-side since there is no server backend)
 - [ ] Set `COINGECKO_API_KEY` in the deployment environment so the demo shows
       the full onchain sections (pools, holders, info)
 - [ ] Submit on Superteam Earn (AI Agents track) before 15 Dec 2026 23:59 UTC
