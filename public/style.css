@@ -1,0 +1,46 @@
+/* Solana DD Agent — fierce, no purple. Black / charcoal / red / amber. */
+:root{--bg:#0c0c0e;--panel:#151517;--line:#2b2b30;--text:#f2f0eb;--muted:#a39f96;--red:#e63b2e;--amber:#ffb020;--green:#3fb96a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;border-bottom:3px solid var(--red);background:#101012;flex-wrap:wrap}
+.brand{font-weight:900;font-size:20px;letter-spacing:.06em}
+.brand span{color:var(--red)}
+.tag{font-size:11px;letter-spacing:.18em;color:var(--amber);font-weight:700}
+main{max-width:920px;margin:0 auto;padding:24px 18px 60px}
+.panel{background:var(--panel);border:1px solid var(--line);padding:22px;margin-bottom:20px}
+h1{margin:0 0 8px;font-size:26px;text-transform:uppercase;letter-spacing:.02em;line-height:1.2}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--amber);border-bottom:1px solid var(--line);padding-bottom:6px;margin:26px 0 10px}
+.sub{color:var(--muted);margin:0 0 18px}
+form{display:flex;gap:10px;flex-wrap:wrap}
+input{flex:1;min-width:260px;background:#0c0c0e;border:1px solid var(--line);color:var(--text);padding:12px 14px;font:14px ui-monospace,Menlo,Consolas,monospace}
+input:focus{outline:2px solid var(--red);outline-offset:0}
+button{cursor:pointer;border:0;background:var(--red);color:#fff;font-weight:800;letter-spacing:.08em;padding:12px 20px;text-transform:uppercase}
+button:hover{filter:brightness(1.15)}
+button:disabled{opacity:.5;cursor:wait}
+button.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+button.chip{background:#232327;color:var(--amber);padding:4px 10px;font-size:12px;letter-spacing:0;text-transform:none}
+.examples{color:var(--muted);font-size:13px;margin:14px 0 0}
+.status{margin:12px 0 0;font-size:13px;color:var(--amber);min-height:20px}
+.hidden{display:none}
+.verdict-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.verdict{padding:6px 16px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--amber);color:#111}
+.verdict.bull{background:var(--green);color:#fff}
+.verdict.bear{background:var(--red);color:#fff}
+.score{font-weight:800;color:var(--amber)}
+.token-line{color:var(--muted);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;word-break:break-all}
+.reason{margin:12px 0 4px}
+.figures{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:16px}
+.fig{background:#0c0c0e;border:1px solid var(--line);padding:10px 12px}
+.fig .k{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.fig .v{font-size:18px;font-weight:800;margin-top:2px;word-break:break-word}
+.fig .v.missing{color:var(--red);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#0c0c0e;color:var(--amber);text-transform:uppercase;font-size:11px;letter-spacing:.06em}
+ul{padding-left:20px}
+li{margin:5px 0}
+.rules-list li{margin:8px 0}
+.meta{color:var(--muted);font-size:13px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+iframe{width:100%;height:520px;border:1px solid var(--line);background:#fff}
+code{background:#232327;padding:1px 5px;font-size:12.5px}
