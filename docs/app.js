@@ -1,5 +1,7 @@
 // Thin client: POSTs to /api/dd, renders the verdict + figures from the
 // agent's JSON, and shows the full memo (same HTML the CLI writes).
+// Pages-only build (docs/ mirror): asset paths are relative, and SAMPLE
+// loads sample-memo.json client-side because there is no server backend.
 const $ = (id) => document.getElementById(id);
 let lastResult = null;
 
@@ -18,13 +20,23 @@ async function run(input, sample = false) {
   $('status').textContent = sample ? 'Loading captured sample run…' : `Agent is fetching live data for ${input}… (CoinGecko + Solana RPC)`;
   $('result').classList.add('hidden');
   try {
-    const res = await fetch('/api/dd', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ input, sample }),
-    });
-    const data = await res.json();
-    if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+    // Pages-only: this static demo has no server.js backend, so the
+    // captured sample memo is loaded straight from sample-memo.json.
+    // Live runs still POST to /api/dd (works when served by server.js).
+    let data;
+    if (sample) {
+      const res = await fetch('sample-memo.json');
+      if (!res.ok) throw new Error(`sample memo unavailable (HTTP ${res.status})`);
+      data = await res.json();
+    } else {
+      const res = await fetch('/api/dd', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ input, sample }),
+      });
+      data = await res.json();
+      if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+    }
     lastResult = data;
     const m = data.metrics;
     const v = $('verdict');
@@ -57,7 +69,9 @@ async function run(input, sample = false) {
       : `Done. Generated ${data.generatedAt}. ${data.warnings.length} gap(s) — see the memo.`;
     $('result').scrollIntoView({ behavior: 'smooth' });
   } catch (err) {
-    $('status').textContent = `Agent failed: ${err.message}`;
+    $('status').textContent = sample
+      ? `Sample failed: ${err.message}`
+      : `Agent failed: ${err.message} — live checks need the local server (node server.js). Try SAMPLE (OFFLINE) for the captured SOL memo.`;
   } finally {
     btn.disabled = false;
   }
