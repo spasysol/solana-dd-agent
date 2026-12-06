@@ -1,0 +1,288 @@
+{
+  "sample": false,
+  "generatedAt": "2026-12-06T08:08:01.553Z",
+  "finishedAt": "2026-12-06T08:09:26.444Z",
+  "input": "BONK",
+  "resolvedVia": "ticker \"BONK\" resolved via /search to CoinGecko coin \"bonk\" (Bonk, symbol BONK); Solana mint from coin platforms: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263; onchain token endpoint needs an API key (401), so the mint was mapped keylessly via /coins/list to \"bonk\" (Bonk)",
+  "name": "Bonk",
+  "symbol": "BONK",
+  "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "coinId": "bonk",
+  "categories": [
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Polygon Ecosystem",
+    "Meme",
+    "Arbitrum Ecosystem",
+    "Ethereum Ecosystem",
+    "Aptos Ecosystem",
+    "Dog-Themed",
+    "Solana Meme",
+    "Neon Ecosystem",
+    "GMCI Meme Index",
+    "GMCI Index",
+    "Made in USA",
+    "Unichain Ecosystem",
+    "Coinbase 50 Index",
+    "4chan-Themed"
+  ],
+  "comparableCategory": "Solana Ecosystem",
+  "comparables": [
+    {
+      "name": "Tether",
+      "symbol": "USDT",
+      "priceUsd": 0.99918,
+      "marketCapUsd": 172536422502,
+      "change24hPct": 0.03885,
+      "volume24hUsd": 103375338080
+    },
+    {
+      "name": "USDC",
+      "symbol": "USDC",
+      "priceUsd": 0.999543,
+      "marketCapUsd": 68762989627,
+      "change24hPct": 0.01763,
+      "volume24hUsd": 23800723028
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "priceUsd": 59.17,
+      "marketCapUsd": 35093687887,
+      "change24hPct": 3.27362,
+      "volume24hUsd": 7067222136
+    },
+    {
+      "name": "USDS",
+      "symbol": "USDS",
+      "priceUsd": 1,
+      "marketCapUsd": 6729334449,
+      "change24hPct": -0.00877,
+      "volume24hUsd": 535775754
+    }
+  ],
+  "metrics": {
+    "priceUsd": 0.00000177,
+    "marketCapUsd": 156413702,
+    "fdvUsd": 156413702,
+    "volume24hUsd": 26468422,
+    "liquidityUsd": null,
+    "change24hPct": 0.89246,
+    "change7dPct": -13.53183364787287,
+    "low7d": 0.000001632557076880011,
+    "high7d": 0.0000022325841823329627,
+    "dailyVolatilityPct": 7.102403894481871,
+    "chartPoints": 169,
+    "athUsd": 0.00005825,
+    "circulatingSupply": 87994262969492.39,
+    "totalSupply": 87994262974492.39,
+    "top1Pct": null,
+    "top10Pct": null,
+    "holderSource": "missing",
+    "topPoolSharePct": null,
+    "mintAuthority": null,
+    "freezeAuthority": null,
+    "rpcSupply": 8799426296449239000,
+    "rpcDecimals": 5,
+    "athDrawdownPct": -96.96137339055795
+  },
+  "poolRows": [],
+  "topPoolIds": [],
+  "holderRows": [],
+  "analysis": {
+    "rules": [
+      {
+        "id": "MOM-24H",
+        "points": 1,
+        "reason": "Up 0.89% in 24h",
+        "evidence": "0.89% (24h)"
+      },
+      {
+        "id": "MOM-7D",
+        "points": 0,
+        "reason": "Down -13.53% in 7d, inside -20% band",
+        "evidence": "-13.53% (7d)"
+      },
+      {
+        "id": "LIQ",
+        "points": 0,
+        "reason": "Liquidity missing — no point given",
+        "evidence": "missing"
+      },
+      {
+        "id": "VOL",
+        "points": 0,
+        "reason": "24h volume is 16.9% of market cap",
+        "evidence": "16.9%"
+      },
+      {
+        "id": "HOLD",
+        "points": 0,
+        "reason": "Holder data missing (CoinGecko top-holders needs an API key; Solana RPC largest-accounts unavailable) — no point given, do NOT assume it is safe",
+        "evidence": "missing"
+      },
+      {
+        "id": "MINT",
+        "points": 1,
+        "reason": "Mint authority is null — supply cannot be inflated by the creator",
+        "evidence": "mintAuthority: null"
+      },
+      {
+        "id": "FREEZE",
+        "points": 0,
+        "reason": "Freeze authority is null — accounts cannot be frozen",
+        "evidence": "freezeAuthority: null"
+      },
+      {
+        "id": "POOL",
+        "points": 0,
+        "reason": "Pool split missing (pool detail endpoint needs an API key) — no point given",
+        "evidence": "missing"
+      },
+      {
+        "id": "ATH",
+        "points": -1,
+        "reason": "Price is -97.0% below all-time high ($0.00005825) — deep drawdown, not by itself a buy signal",
+        "evidence": "-97.0% vs ATH"
+      }
+    ],
+    "flags": [
+      {
+        "level": "warning",
+        "text": "Liquidity could not be verified from the API (endpoint needs a key or returned no data). Do not assume it is deep.",
+        "evidence": "missing"
+      },
+      {
+        "level": "warning",
+        "text": "Holder concentration could NOT be verified. This is a blind spot — check holders yourself before sizing any position.",
+        "evidence": "missing"
+      }
+    ],
+    "score": 1,
+    "verdict": "Watch",
+    "verdictReason": "Score 1 is between -1 and +2: not enough evidence for Bull, no Bear trigger. Watch for the missing data and the flags above.",
+    "hasCritical": false
+  },
+  "warnings": [
+    "Onchain token lookup failed (401: Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing.) — price/liquidity from the token endpoint will be missing.",
+    "Pool detail unavailable (401: Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing.). Pool split will be missing unless the pro key is set.",
+    "Top-holders unavailable (401: Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing.). Holder concentration will be missing unless the pro key is set.",
+    "Token info unavailable (401: Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing.).",
+    "Solana RPC largest-accounts failed (429: RPC error 429: Too many requests for a specific RPC call) — holder split from RPC will be missing."
+  ],
+  "sources": [
+    {
+      "label": "search coins",
+      "endpoint": "/search?query=BONK",
+      "fetchedAt": "2026-12-06T08:08:01.555Z",
+      "ok": true,
+      "status": 200,
+      "note": ""
+    },
+    {
+      "label": "coin detail (market data, categories, platforms)",
+      "endpoint": "/coins/bonk?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false",
+      "fetchedAt": "2026-12-06T08:08:03.390Z",
+      "ok": true,
+      "status": 200,
+      "note": ""
+    },
+    {
+      "label": "onchain token (price, FDV, mcap, volume, top pools)",
+      "endpoint": "/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "fetchedAt": "2026-12-06T08:08:04.949Z",
+      "ok": false,
+      "status": 401,
+      "note": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
+    },
+    {
+      "label": "coins list with platforms (mint -> coin id)",
+      "endpoint": "/coins/list?include_platform=true",
+      "fetchedAt": "2026-12-06T08:08:06.347Z",
+      "ok": true,
+      "status": 200,
+      "note": ""
+    },
+    {
+      "label": "coin price history (7d)",
+      "endpoint": "/coins/bonk/market_chart?vs_currency=usd&days=7",
+      "fetchedAt": "2026-12-06T08:08:08.257Z",
+      "ok": true,
+      "status": 200,
+      "note": ""
+    },
+    {
+      "label": "coin categories",
+      "endpoint": "/coins/categories?order=market_cap_desc",
+      "fetchedAt": "2026-12-06T08:08:09.750Z",
+      "ok": true,
+      "status": 200,
+      "note": ""
+    },
+    {
+      "label": "comparable coins in same category",
+      "endpoint": "/coins/markets?vs_currency=usd&category=solana-ecosystem&order=market_cap_desc&per_page=5&page=1&sparkline=false&price_change_percentage=24h",
+      "fetchedAt": "2026-12-06T08:08:11.160Z",
+      "ok": true,
+      "status": 200,
+      "note": "succeeded after 1 rate-limit retry"
+    },
+    {
+      "label": "onchain token pools (DEX, reserve, volume)",
+      "endpoint": "/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+      "fetchedAt": "2026-12-06T08:09:19.423Z",
+      "ok": false,
+      "status": 401,
+      "note": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
+    },
+    {
+      "label": "onchain top holders",
+      "endpoint": "/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders",
+      "fetchedAt": "2026-12-06T08:09:20.841Z",
+      "ok": false,
+      "status": 401,
+      "note": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
+    },
+    {
+      "label": "onchain token info (security / links)",
+      "endpoint": "/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+      "fetchedAt": "2026-12-06T08:09:22.213Z",
+      "ok": false,
+      "status": 401,
+      "note": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
+    },
+    {
+      "label": "onchain simple token price",
+      "endpoint": "/onchain/simple/networks/solana/token_price/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?include_24hr_vol=true&include_24hr_price_change=true&include_market_cap=true",
+      "fetchedAt": "2026-12-06T08:09:23.584Z",
+      "ok": false,
+      "status": 401,
+      "note": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
+    },
+    {
+      "label": "Solana RPC getAccountInfo",
+      "endpoint": "POST https://api.mainnet-beta.solana.com :: getAccountInfo",
+      "fetchedAt": "2026-12-06T08:09:23.801Z",
+      "ok": true,
+      "status": 200,
+      "note": ""
+    },
+    {
+      "label": "Solana RPC getTokenSupply",
+      "endpoint": "POST https://api.mainnet-beta.solana.com :: getTokenSupply",
+      "fetchedAt": "2026-12-06T08:09:24.374Z",
+      "ok": true,
+      "status": 200,
+      "note": ""
+    },
+    {
+      "label": "Solana RPC getTokenLargestAccounts",
+      "endpoint": "POST https://api.mainnet-beta.solana.com :: getTokenLargestAccounts",
+      "fetchedAt": "2026-12-06T08:09:26.062Z",
+      "ok": false,
+      "status": 429,
+      "note": "RPC error 429: Too many requests for a specific RPC call"
+    }
+  ],
+  "apiMode": "public"
+}
