@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana DD Agent — Grounded Token Due Diligence</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">SOLANA <span>DD AGENT</span></div>
+  <div class="tag">GROUNDED IN DATA. NO INVENTED NUMBERS.</div>
+</header>
+
+<main>
+  <section class="panel hero">
+    <h1>Due diligence, before you ape.</h1>
+    <p class="sub">Paste a Solana mint address or ticker. The agent pulls live CoinGecko API + Solana onchain data, scores the token on stated rules, and writes a memo where <strong>every figure cites its endpoint</strong>. Anything the API did not return is marked <strong>missing</strong> — never guessed.</p>
+    <form id="dd-form">
+      <input id="input" type="text" placeholder="So11111111111111111111111111111111111111112  or  BONK" autocomplete="off" spellcheck="false">
+      <button type="submit" id="run-btn">RUN DD ▸</button>
+      <button type="button" id="sample-btn" class="ghost">SAMPLE (OFFLINE)</button>
+    </form>
+    <p class="examples">Try:
+      <button type="button" class="chip" data-v="So11111111111111111111111111111111111111112">SOL</button>
+      <button type="button" class="chip" data-v="BONK">BONK</button>
+      <button type="button" class="chip" data-v="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK mint</button>
+    </p>
+    <p id="status" class="status"></p>
+  </section>
+
+  <section id="result" class="panel hidden">
+    <div class="verdict-row">
+      <span id="verdict" class="verdict">—</span>
+      <span id="score" class="score"></span>
+      <span id="token-line" class="token-line"></span>
+    </div>
+    <p id="verdict-reason" class="reason"></p>
+    <div id="figures" class="figures"></div>
+    <h2>Risk flags</h2>
+    <ul id="flags"></ul>
+    <h2>Score breakdown</h2>
+    <table id="rules"><thead><tr><th>Rule</th><th>Pts</th><th>Reason</th><th>Evidence</th></tr></thead><tbody></tbody></table>
+    <h2>Full memo</h2>
+    <p class="meta">Every figure in the memo cites its source endpoint. Open it in a new tab or download the CLI output.</p>
+    <div class="actions">
+      <button id="open-memo" class="ghost">OPEN MEMO (HTML)</button>
+      <button id="copy-md" class="ghost">COPY MEMO (MARKDOWN)</button>
+    </div>
+    <iframe id="memo-frame" title="DD memo"></iframe>
+  </section>
+
+  <section class="panel how">
+    <h2>How it scores — no black box</h2>
+    <ul class="rules-list">
+      <li><b>Bull</b> at +3 or more, no critical flag. <b>Bear</b> at −2 or below, or any critical flag. Else <b>Watch</b>.</li>
+      <li>Points from: 24h / 7d momentum, liquidity depth, volume vs market cap, holder concentration, mint &amp; freeze authority (Solana RPC), top-pool dominance, distance from ATH.</li>
+      <li>Missing data scores <b>0</b> and is flagged — the agent never assumes a missing check passed.</li>
+      <li>Some CoinGecko onchain endpoints (pools detail, top holders, token info) need an API key; without one the agent says so and those sections stay missing. Set <code>COINGECKO_API_KEY</code> to unlock them.</li>
+    </ul>
+    <p class="meta">Data: CoinGecko API. Solana onchain data via Solana RPC. Research only — not financial advice.</p>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
