@@ -46,19 +46,50 @@ node agent.js --sample                                      # offline demo from 
 node server.js        # http://localhost:3000
 ```
 
-Verified live runs (6 Dec 2026, public mode, no key):
+Optional: copy `.env.example` to `.env` (or export the variables) and set
+`COINGECKO_API_KEY` to unlock the key-gated onchain endpoints. The agent
+reads the variables straight from the environment — there is no dotenv
+loader — so `COINGECKO_API_KEY=<key> node agent.js BONK` also works. Never
+commit a real key; `.env` is git-ignored.
+
+Verified live runs (6 Dec 2026, public mode, no key). Figures below are from
+the cited run files; a fresh run will differ as the market moves:
 
 | Token | Price | 24h | 7d | Verdict (score) | Memo |
 |---|---|---|---|---|---|
 | Wrapped SOL | $58.46 | +3.08% | −15.95% | Watch (2) | `output/memo-sol-2026-12-06T08-05-24.md` |
-| BONK | $0.00000177 | +0.89% | −13.53% | Watch (1) | `output/memo-bonk-2026-12-06T08-09-26.md` |
+| BONK | $0.00000176 | +0.28% | −13.71% | Watch (1) | `output/memo-bonk-2026-12-06T08-13-03.md` |
 
 BONK extras verified via Solana RPC in both runs: mint authority null,
 freeze authority null. BONK comparables now correctly use the
 "Solana Ecosystem" category (an earlier build matched the oversized
 "Made in USA" category — fixed by preferring Solana-specific categories).
+An earlier BONK run (`output/memo-bonk-2026-12-06T08-09-26.md`) recorded
+$0.00000177 / +0.89% / −13.53% — same verdict, Watch (1).
 
-## CoinGecko API — role and endpoints
+## Screenshots
+
+Web UI running keyless (public CoinGecko API + Solana RPC, no key). The live
+BONK run shows the honest "missing" fields: liquidity and top-10 holders are
+unavailable without an API key, and the memo says so instead of guessing.
+
+![Web UI — hero](screenshots/01-ui-hero.png)
+*Web UI home: paste a mint or ticker, run the agent.*
+
+![Web UI — sample SOL memo](screenshots/02-ui-sample-sol.png)
+*Offline sample run (captured live SOL data): Watch, score 2 — Top-10 holders
+shown as "missing".*
+
+![Web UI — live BONK run, keyless](screenshots/03-ui-live-bonk.png)
+*Live keyless BONK run: Watch, score 1 — price $0.00000186, 24h +12.27%,
+liquidity and top-10 holders "missing" (key-gated endpoints return 401).*
+
+![Memo — Gaps & warnings](screenshots/05-memo-gaps-missing.png)
+*Rendered memo (`output/memo.html`, latest BONK run): the "Gaps & warnings"
+section lists every endpoint that could not be verified, with the 401/429
+reason, followed by the full Sources table.*
+
+## How CoinGecko API is used
 
 CoinGecko data is the core of the product: price, market cap, volume,
 liquidity, pools, holders, history and comparables all come from it. Solana
@@ -109,7 +140,7 @@ calls ~1.2s apart and retries 429s with backoff (6s / 15s / 30s). A run takes
 roughly 1–2 minutes in public mode. The Solana RPC `getTokenLargestAccounts`
 call is also often 429 — when it fails, holder data stays missing.
 
-## Solana use
+## How Solana is used
 
 - The token itself is a Solana mint; pools are Solana DEX pools (Orca,
   Meteora, …), holders are Solana token accounts.
@@ -155,6 +186,8 @@ public/             web UI (index.html, style.css, app.js) — dark, fierce, no 
 sample/
   sample-sol.json   captured live SOL run for offline --sample demo
 output/             generated memos (SOL + BONK verified runs)
+.env.example        environment variables (empty placeholders, no real keys)
+screenshots/        web UI + memo screenshots for this README
 ```
 
 ## Limits (honest)
@@ -166,16 +199,18 @@ output/             generated memos (SOL + BONK verified runs)
   ~$16B; the memo cites it as reported, it is not independently verified.
 - This is research, not financial advice. Verify the cited endpoints yourself.
 
-## Still missing for submission
+## Submission status
 
-- [ ] Public GitHub repo (create via browser upload, Dec 2026) — do not put
-      any API key in it
-- [ ] Live demo link (deploy the web UI, or submit the repo link for the
-      agent/CLI) + demo video ≤ 3 min showing a live run
+- [x] Public GitHub repo: https://github.com/spasysol/solana-dd-agent — no
+      API key in it (`.env` is git-ignored; the key lives in the Secure Vault)
+- [x] Demo video ≤ 3 min: https://www.youtube.com/watch?v=lkH5IHw1arg
+      (57 s, Unlisted) — shows a live run
+- [x] Live demo link: https://spasysol.github.io/solana-dd-agent/
+      (GitHub Pages, static mirror of `public/`)
 - [ ] Set `COINGECKO_API_KEY` in the deployment environment so the demo shows
       the full onchain sections (pools, holders, info)
 - [ ] Submit on Superteam Earn (AI Agents track) before 15 Dec 2026 23:59 UTC
 - [ ] Builder: Spasy Sol — Superteam Earn @spasysol, GitHub @SpasySol,
       X @Spacy_Sol
 
-*Data: CoinGecko API. Solana onchain data via Solana RPC.*
+*Data: [CoinGecko API](https://www.coingecko.com/en/api). Solana onchain data via Solana RPC.*
