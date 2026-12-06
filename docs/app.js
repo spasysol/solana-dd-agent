@@ -34,8 +34,13 @@ async function run(input, sample = false) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ input, sample }),
       });
-      data = await res.json();
-      if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+      // On Pages the backend does not exist, so /api/dd returns the 404
+      // HTML page — parse defensively so the user sees a clean message,
+      // not a raw JSON syntax error.
+      let payload;
+      try { payload = await res.json(); } catch { throw new Error(`HTTP ${res.status}`); }
+      if (!res.ok) throw new Error(payload.error || `HTTP ${res.status}`);
+      data = payload;
     }
     lastResult = data;
     const m = data.metrics;
