@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DD Memo — Wrapped SOL (SOL)</title>
+<style>
+:root{--bg:#0d0d0f;--panel:#16161a;--line:#2a2a30;--text:#f2f0eb;--muted:#a8a49c;--red:#e63b2e;--amber:#ffb020;--green:#3fb96a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:880px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:26px;letter-spacing:.02em;border-left:6px solid var(--red);padding-left:14px;text-transform:uppercase}
+h2{font-size:17px;text-transform:uppercase;letter-spacing:.08em;color:var(--amber);border-bottom:1px solid var(--line);padding-bottom:6px;margin-top:34px}
+.verdict{display:inline-block;padding:6px 14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--amber);color:#111}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px}th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}th{background:var(--panel);text-transform:uppercase;font-size:11px;letter-spacing:.06em;color:var(--amber)}tr:nth-child(even) td{background:#121215}
+code{background:#232329;padding:1px 5px;border-radius:3px;font-size:12.5px;word-break:break-all}
+blockquote{border-left:4px solid var(--amber);margin:14px 0;padding:10px 14px;background:var(--panel);color:var(--muted)}
+a{color:var(--amber)}hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+p{margin:8px 0}ul{padding-left:20px}li{margin:4px 0}
+.meta{color:var(--muted);font-size:13px}
+</style></head><body><main>
+<p class="meta">Solana DD Agent — grounded token due-diligence &middot; Long Tail Hackathon, AI Agents track &middot; Data: CoinGecko API + Solana RPC</p>
+<p><span class="verdict">Verdict: Watch &middot; score 2</span></p>
+<h1>Due-Diligence Memo: Wrapped SOL (SOL)</h1>
+
+<blockquote>Live memo — every figure below was fetched from the endpoint cited next to it, or is marked <strong>missing</strong>.</blockquote>
+
+<ul>
+<li><strong>Generated:</strong> 2026-12-06T08:04:02.502Z (UTC)</li>
+</ul>
+<ul>
+<li><strong>Input:</strong> <code>So11111111111111111111111111111111111111112</code> — input is a Solana mint address (base58, 32–44 chars)</li>
+</ul>
+<ul>
+<li><strong>Mint (Solana):</strong> <code>So11111111111111111111111111111111111111112</code></li>
+</ul>
+<ul>
+<li><strong>CoinGecko coin id:</strong> <code>wrapped-solana</code></li>
+</ul>
+<ul>
+<li><strong>Categories:</strong> Crypto-Backed Tokens, Wrapped-Tokens, Solana Ecosystem</li>
+</ul>
+<ul>
+<li><strong>API mode:</strong> public (public = no key; pro = COINGECKO_API_KEY set)</li>
+</ul>
+
+<h2>Verdict: Watch (score 2)</h2>
+
+<p>Score 2 is between -1 and +2: not enough evidence for Bull, no Bear trigger. Watch for the missing data and the flags above.</p>
+
+<p>Score rule: Bull at +3 or more with no critical flag; Bear at -2 or below, or if any critical flag is present; otherwise Watch. Each rule and its evidence are listed under &quot;Score breakdown&quot;.</p>
+
+<h2>Key figures</h2>
+
+<table><thead><tr><th>Figure</th><th>Value</th><th>Source</th></tr></thead><tbody>
+<tr><td>Price (USD)</td><td>$58.4573</td><td>[S1]</td></tr>
+<tr><td>Market cap</td><td>$799.16M</td><td>[S1]</td></tr>
+<tr><td>Fully diluted valuation</td><td>$800.14M</td><td>[S1]</td></tr>
+<tr><td>24h volume</td><td>$2.10B</td><td>[S1]</td></tr>
+<tr><td>Total liquidity (reported reserve)</td><td>$16.05B</td><td>[S1]</td></tr>
+<tr><td>24h change</td><td>+3.08%</td><td>[S2]</td></tr>
+<tr><td>7d change</td><td>-15.95%</td><td>[S3]</td></tr>
+<tr><td>7d low / high</td><td>$53.8801 / $73.8174</td><td>[S3]</td></tr>
+<tr><td>Daily volatility (stdev of daily log returns, 7d)</td><td>8.03% / day</td><td>[S3]</td></tr>
+<tr><td>All-time high</td><td>$290.3</td><td>[S2]</td></tr>
+<tr><td>Circulating supply</td><td>13,652,582.263</td><td>[S2]</td></tr>
+<tr><td>Total supply</td><td>13,652,582.263</td><td>[S2]</td></tr>
+<tr><td>Top-1 holder share</td><td>missing</td><td>[S7]</td></tr>
+<tr><td>Top-10 holder share</td><td>missing</td><td>[S7]</td></tr>
+<tr><td>Top pool share of liquidity</td><td>missing</td><td>[S6]</td></tr>
+<tr><td>Mint authority</td><td>null (renounced / none)</td><td>[S10]</td></tr>
+<tr><td>Freeze authority</td><td>null (none)</td><td>[S10]</td></tr>
+</tbody></table>
+
+<h2>Price history (7d)</h2>
+
+<p>CoinGecko market_chart returned 169 hourly points [S3]. 7d change -15.95% (first point vs last point), range $53.8801 – $73.8174.</p>
+
+<h2>Pools (Solana DEX)</h2>
+
+<p>Pool detail endpoint needs an API key, so reserves per pool are missing. The token endpoint did list 3 top pool(s) by id [S1]:</p>
+
+<ul>
+<li><code>HWwd82pM8UbLybbBMfCnBKJNikThREAF8nHTh9Jp9g8c</code></li>
+</ul>
+<ul>
+<li><code>Hoa2tCQvUKQQHyPEtopNZw8ME62fBDkekXwwbWvYQTC</code></li>
+</ul>
+<ul>
+<li><code>AEEgRhhrLySNQ8mnhjuM14MWH43nKcATSyEZc4QYRnNL</code></li>
+</ul>
+
+<h2>Holders</h2>
+
+<p>Holder concentration is <strong>missing</strong>. CoinGecko top-holders needs an API key and the Solana RPC largest-accounts call did not return data in this run. Do not assume holders are spread out.</p>
+
+<h2>Security (Solana onchain)</h2>
+
+<ul>
+<li>Mint authority: null — supply cannot be inflated by the creator [S10]</li>
+</ul>
+<ul>
+<li>Freeze authority: null — accounts cannot be frozen [S10]</li>
+</ul>
+<ul>
+<li>Token decimals (RPC): 9</li>
+</ul>
+
+<h2>Comparables (same category)</h2>
+
+<p>Category: Crypto-Backed Tokens [S5]. Same-category coins by market cap, for scale — not a recommendation.</p>
+
+<table><thead><tr><th>Coin</th><th>Price</th><th>Market cap</th><th>24h</th><th>24h volume</th></tr></thead><tbody>
+<tr><td>Wrapped stETH (WSTETH)</td><td>$1,754.38</td><td>$6.53B</td><td>+0.11%</td><td>$27.12M</td></tr>
+<tr><td>Wrapped Beacon ETH (WBETH)</td><td>$1,560.62</td><td>$5.46B</td><td>+0.37%</td><td>$25.40M</td></tr>
+<tr><td>Wrapped Bitcoin (WBTC)</td><td>$44,019</td><td>$5.17B</td><td>-1.35%</td><td>$757.82M</td></tr>
+<tr><td>Coinbase Wrapped BTC (CBBTC)</td><td>$44,061</td><td>$4.69B</td><td>-1.51%</td><td>$1.03B</td></tr>
+</tbody></table>
+
+<h2>Risk flags</h2>
+
+<ul>
+<li><strong>[WARNING]</strong> Holder concentration could NOT be verified. This is a blind spot — check holders yourself before sizing any position. (evidence: missing)</li>
+</ul>
+
+<h2>Score breakdown</h2>
+
+<table><thead><tr><th>Rule</th><th>Points</th><th>Reason</th><th>Evidence</th></tr></thead><tbody>
+<tr><td>MOM-24H</td><td>+1</td><td>Up 3.08% in 24h</td><td>3.08% (24h)</td></tr>
+<tr><td>MOM-7D</td><td>0</td><td>Down -15.95% in 7d, inside -20% band</td><td>-15.95% (7d)</td></tr>
+<tr><td>LIQ</td><td>+1</td><td>Liquidity $16,046,248,630 (&gt;= $1M)</td><td>$16,046,248,629.878</td></tr>
+<tr><td>VOL</td><td>0</td><td>24h volume is 263.0% of market cap</td><td>263.0%</td></tr>
+<tr><td>HOLD</td><td>0</td><td>Holder data missing (CoinGecko top-holders needs an API key; Solana RPC largest-accounts unavailable) — no point given, do NOT assume it is safe</td><td>missing</td></tr>
+<tr><td>MINT</td><td>+1</td><td>Mint authority is null — supply cannot be inflated by the creator</td><td>mintAuthority: null</td></tr>
+<tr><td>FREEZE</td><td>0</td><td>Freeze authority is null — accounts cannot be frozen</td><td>freezeAuthority: null</td></tr>
+<tr><td>POOL</td><td>0</td><td>Pool split missing (pool detail endpoint needs an API key) — no point given</td><td>missing</td></tr>
+<tr><td>ATH</td><td>-1</td><td>Price is -79.9% below all-time high ($290.3) — deep drawdown, not by itself a buy signal</td><td>-79.9% vs ATH</td></tr>
+</tbody></table>
+
+<p><strong>Total score: 2.</strong> Score 2 is between -1 and +2: not enough evidence for Bull, no Bear trigger. Watch for the missing data and the flags above.</p>
+
+<h2>Gaps &amp; warnings (what the agent could NOT verify)</h2>
+
+<ul>
+<li>Pool detail unavailable (401: Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing.). Pool split will be missing unless the pro key is set.</li>
+</ul>
+<ul>
+<li>Top-holders unavailable (401: Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing.). Holder concentration will be missing unless the pro key is set.</li>
+</ul>
+<ul>
+<li>Token info unavailable (401: Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing.).</li>
+</ul>
+<ul>
+<li>Solana RPC largest-accounts failed (429: RPC error 429: Too many requests for a specific RPC call) — holder split from RPC will be missing.</li>
+</ul>
+
+<h2>Sources — every endpoint attempted</h2>
+
+<table><thead><tr><th>#</th><th>Endpoint</th><th>Fetched (UTC)</th><th>Status</th><th>Note</th></tr></thead><tbody>
+<tr><td>S1</td><td>onchain token (price, FDV, mcap, volume, top pools) — <code>/onchain/networks/solana/tokens/So11111111111111111111111111111111111111112</code></td><td>2026-12-06T08:04:03.704Z</td><td>OK (200)</td><td>—</td></tr>
+<tr><td>S2</td><td>coin detail (market data, categories, platforms) — <code>/coins/wrapped-solana?localization=false&amp;tickers=false&amp;market_data=true&amp;community_data=false&amp;developer_data=false</code></td><td>2026-12-06T08:04:05.644Z</td><td>OK (200)</td><td>—</td></tr>
+<tr><td>S3</td><td>coin price history (7d) — <code>/coins/wrapped-solana/market_chart?vs_currency=usd&amp;days=7</code></td><td>2026-12-06T08:04:07.220Z</td><td>OK (200)</td><td>—</td></tr>
+<tr><td>S4</td><td>coin categories — <code>/coins/categories?order=market_cap_desc</code></td><td>2026-12-06T08:04:08.715Z</td><td>OK (200)</td><td>—</td></tr>
+<tr><td>S5</td><td>comparable coins in same category — <code>/coins/markets?vs_currency=usd&amp;category=asset-backed-tokens&amp;order=market_cap_desc&amp;per_page=5&amp;page=1&amp;sparkline=false&amp;price_change_percentage=24h</code></td><td>2026-12-06T08:04:10.147Z</td><td>OK (200)</td><td>succeeded after 1 rate-limit retry</td></tr>
+<tr><td>S6</td><td>onchain token pools (DEX, reserve, volume) — <code>/onchain/networks/solana/tokens/So11111111111111111111111111111111111111112/pools</code></td><td>2026-12-06T08:05:18.080Z</td><td>FAILED (401)</td><td>Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing.</td></tr>
+<tr><td>S7</td><td>onchain top holders — <code>/onchain/networks/solana/tokens/So11111111111111111111111111111111111111112/top_holders</code></td><td>2026-12-06T08:05:19.410Z</td><td>FAILED (401)</td><td>Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing.</td></tr>
+<tr><td>S8</td><td>onchain token info (security / links) — <code>/onchain/networks/solana/tokens/So11111111111111111111111111111111111111112/info</code></td><td>2026-12-06T08:05:20.741Z</td><td>FAILED (401)</td><td>Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing.</td></tr>
+<tr><td>S9</td><td>onchain simple token price — <code>/onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112?include_24hr_vol=true&amp;include_24hr_price_change=true&amp;include_market_cap=true</code></td><td>2026-12-06T08:05:22.071Z</td><td>FAILED (401)</td><td>Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing.</td></tr>
+<tr><td>S10</td><td>Solana RPC getAccountInfo — <code>POST https://api.mainnet-beta.solana.com :: getAccountInfo</code></td><td>2026-12-06T08:05:22.202Z</td><td>OK (200)</td><td>—</td></tr>
+<tr><td>S11</td><td>Solana RPC getTokenSupply — <code>POST https://api.mainnet-beta.solana.com :: getTokenSupply</code></td><td>2026-12-06T08:05:22.583Z</td><td>OK (200)</td><td>—</td></tr>
+<tr><td>S12</td><td>Solana RPC getTokenLargestAccounts — <code>POST https://api.mainnet-beta.solana.com :: getTokenLargestAccounts</code></td><td>2026-12-06T08:05:24.210Z</td><td>FAILED (429)</td><td>RPC error 429: Too many requests for a specific RPC call</td></tr>
+</tbody></table>
+
+<h2>Method &amp; limits</h2>
+
+<ul>
+<li>The agent fetches live data at run time, computes only from those numbers, and cites the endpoint per figure. Nothing is filled in from memory or guesswork.</li>
+</ul>
+<ul>
+<li>Some CoinGecko onchain endpoints (pools detail, top holders, token info, simple token price, pool OHLCV) return 401 on the public API without a key. With COINGECKO_API_KEY set (pro API, e.g. the free Analyst key from the Long Tail form) the agent retries them on pro-api.coingecko.com and those sections fill in.</li>
+</ul>
+<ul>
+<li>Solana RPC (api.mainnet-beta.solana.com, no key) is used for mint/freeze authority and supply. Its largest-accounts call is often rate-limited (429) — when it fails, holder data stays missing.</li>
+</ul>
+<ul>
+<li>This memo is research, not financial advice. Verify the cited endpoints yourself before any decision.</li>
+</ul>
+
+<hr>
+<p>*Data: CoinGecko API. Solana onchain data via Solana RPC. Built 6 Dec 2026 for the Long Tail hackathon (AI Agents track).*</p>
+</main></body></html>
